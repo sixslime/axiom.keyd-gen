@@ -1,0 +1,22 @@
+# modifier names/layers: shift, alt, control, meta, altgr
+[layer.main.map]
+a = 'b'
+# activate layer:
+b = { layer = 'foo' }
+# arbitrary keyd value; interpreters should read this as the 'hint'.
+c = { keyd = '<arbitrary keyd value>', hint = { layer = 'multi_mod' }}
+# noop:
+d = {}
+
+[layer.foo.map]
+b = 'c'
+
+[layer.shift]
+modifiers = ['shift']
+[layer.shift.map]
+'/' = 'o'
+
+[layer.multi_mod]
+modifiers = ['alt', 'control']
+[layer.multi_mod.map]
+c = 'd'
